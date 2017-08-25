@@ -24,8 +24,8 @@ CNN利用了三个重要的思路，能够帮助改善机器学习系统：稀�
 * 输入Q和A为**[batch_size, sequence_length, embed_size]**
 * HL(Hidden Layer)使用tanh函数，输出为**[batch_size, sequence_length, hidden_size]**
 * 之后经过CNN层，为带多个filter的单卷积层，输出为**[batch_size, sequence_size-filter_size+1, 1, channels]**，经过P(1-max-pooling)后为**[batch_size, 1, 1, channels]**
-* 如果有n个不同类型的filter，则最后输出为**[batch_size, 1, 1, channels*n]**
-* 再经过reshape后，可以转为**[batch_size, channels*n]**，之后再计算batch里每个样本的余弦相似度，最后输出为**[batch_size]**
+* 如果有n个不同类型的filter，则最后输出为 **[batch_size, 1, 1, channels*n]**
+* 再经过reshape后，可以转为 **[batch_size, channels*n]** ，之后再计算batch里每个样本的余弦相似度，最后输出为**[batch_size]**
 
 ## 四、数据说明
 
